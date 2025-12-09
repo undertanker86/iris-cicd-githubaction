@@ -10,7 +10,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'src'))
 from app import app, load_model
 
-# Load model before running tests
+# Load model 
 load_model()
 
 client = TestClient(app)
